@@ -1,0 +1,235 @@
+2026-04-05 20:44:17,658 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 20:47:09,011 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 20:47:40,701 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 20:47:40,783 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 20:47:40,784 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 20:47:40,794 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 20:47:40,805 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 20:47:40,813 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 20:47:40,851 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 20:47:41,360 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 20:47:41,361 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 20:47:45,925 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 20:48:05,427 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 20:48:05,435 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 20:48:05,450 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 20:48:05,478 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 20:48:06,014 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,277 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes "HTTP/1.1 307 Temporary Redirect"
+2026-04-05 20:48:06,278 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-05 20:48:06,302 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-05 20:48:06,302 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,304 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-05 20:48:06,304 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png "HTTP/1.1 307 Temporary Redirect"
+2026-04-05 20:48:06,315 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/model.safetensors "HTTP/1.1 302 Found"
+2026-04-05 20:48:06,316 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-05 20:48:06,329 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,329 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,329 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,357 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,370 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,375 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,376 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,377 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json "HTTP/1.1 200 OK"
+2026-04-05 20:48:06,436 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md "HTTP/1.1 200 OK"
+2026-04-05 20:48:08,474 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/xet-read-token/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8 "HTTP/1.1 200 OK"
+2026-04-05 20:48:47,524 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 20:48:47,536 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 20:48:47,538 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 20:48:56,670 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [39]: std::bad_alloc
+2026-04-05 20:48:56,760 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [40]: std::bad_alloc
+2026-04-05 20:48:56,875 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [41]: std::bad_alloc
+2026-04-05 20:48:56,962 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [42]: std::bad_alloc
+2026-04-05 20:48:57,046 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [43]: std::bad_alloc
+2026-04-05 20:48:57,142 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [44]: std::bad_alloc
+2026-04-05 20:48:57,226 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [45]: std::bad_alloc
+2026-04-05 20:48:57,328 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [46]: std::bad_alloc
+2026-04-05 20:48:57,421 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [47]: std::bad_alloc
+2026-04-05 20:48:57,510 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [48]: std::bad_alloc
+2026-04-05 20:48:57,587 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [49]: std::bad_alloc
+2026-04-05 20:48:57,674 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [50]: std::bad_alloc
+2026-04-05 20:48:57,746 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [51]: std::bad_alloc
+2026-04-05 20:48:57,823 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [52]: std::bad_alloc
+2026-04-05 20:48:58,514 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [57]: std::bad_alloc
+2026-04-05 20:48:58,626 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [58]: std::bad_alloc
+2026-04-05 20:48:58,696 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [59]: std::bad_alloc
+2026-04-05 20:48:58,797 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [60]: std::bad_alloc
+2026-04-05 20:48:58,870 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [61]: std::bad_alloc
+2026-04-05 20:48:58,940 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [62]: std::bad_alloc
+2026-04-05 20:48:59,032 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [63]: std::bad_alloc
+2026-04-05 20:48:59,127 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [64]: std::bad_alloc
+2026-04-05 20:48:59,193 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [65]: std::bad_alloc
+2026-04-05 20:48:59,484 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [66]: std::bad_alloc
+2026-04-05 20:49:00,564 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [67]: std::bad_alloc
+2026-04-05 20:49:00,643 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [68]: std::bad_alloc
+2026-04-05 20:49:00,716 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [69]: std::bad_alloc
+2026-04-05 20:49:00,787 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [70]: std::bad_alloc
+2026-04-05 20:49:01,848 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [71]: std::bad_alloc
+2026-04-05 20:49:02,931 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [72]: std::bad_alloc
+2026-04-05 20:49:04,016 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [73]: std::bad_alloc
+2026-04-05 20:49:05,112 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [74]: std::bad_alloc
+2026-04-05 20:49:06,174 - docling.pipeline.standard_pdf_pipeline - ERROR - Stage preprocess failed for run 1, pages [75]: std::bad_alloc
+2026-04-05 21:13:19,226 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:17:05,756 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:18:24,577 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:20:08,559 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:20:55,874 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:20:58,868 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:20:58,944 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:20:58,944 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 21:20:58,951 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:20:58,955 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 21:20:58,963 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:20:58,977 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 21:20:59,008 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 21:20:59,009 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 21:20:59,189 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:20:59,608 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 21:20:59,621 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:20:59,628 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 21:20:59,641 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:21:00,246 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 21:21:00,476 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:21:00,481 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 21:21:00,483 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 21:21:14,955 - docling.document_converter - INFO - Finished converting document amazon_10k_report.pdf in 16.09 sec.
+2026-04-05 21:21:15,009 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:21:15,443 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gpt-4o-mini:generateContent "HTTP/1.1 404 Not Found"
+2026-04-05 21:22:44,419 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:22:47,407 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:22:47,440 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:22:47,441 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 21:22:47,449 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:22:47,451 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 21:22:47,458 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:22:47,467 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 21:22:47,492 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 21:22:47,493 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 21:22:47,625 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:22:48,027 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 21:22:48,043 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:22:48,048 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 21:22:48,060 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:22:48,587 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 21:22:48,831 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:22:48,833 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 21:22:48,835 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 21:23:01,238 - docling.document_converter - INFO - Finished converting document amazon_10k_report.pdf in 13.83 sec.
+2026-04-05 21:23:01,264 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:23:08,194 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:23:08,208 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:23:08,213 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:23:08,213 - docling.pipeline.base_pipeline - INFO - Processing document apple_10k_report.pdf
+2026-04-05 21:23:21,153 - docling.document_converter - INFO - Finished converting document apple_10k_report.pdf in 12.95 sec.
+2026-04-05 21:23:21,170 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:23:25,035 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:23:25,087 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:23:25,108 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:23:25,108 - docling.pipeline.base_pipeline - INFO - Processing document microsoft_10k_report.pdf
+2026-04-05 21:23:37,236 - docling.document_converter - INFO - Finished converting document microsoft_10k_report.pdf in 12.15 sec.
+2026-04-05 21:23:37,266 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:23:44,925 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:23:45,001 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:23:45,007 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:23:45,007 - docling.pipeline.base_pipeline - INFO - Processing document nvidia_10k_report.pdf
+2026-04-05 21:23:57,428 - docling.document_converter - INFO - Finished converting document nvidia_10k_report.pdf in 12.43 sec.
+2026-04-05 21:23:57,453 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:24:04,337 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:24:04,398 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:24:04,406 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:24:04,406 - docling.pipeline.base_pipeline - INFO - Processing document tesla_10k_report.pdf
+2026-04-05 21:24:16,516 - docling.document_converter - INFO - Finished converting document tesla_10k_report.pdf in 12.12 sec.
+2026-04-05 21:24:16,541 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:24:25,376 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:34:58,221 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 21:35:01,246 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:35:01,281 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:35:01,281 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 21:35:01,289 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:35:01,291 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 21:35:01,298 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:35:01,308 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 21:35:01,334 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 21:35:01,334 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 21:35:01,466 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:35:01,873 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 21:35:01,887 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:35:01,891 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 21:35:01,906 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 21:35:02,465 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 21:35:02,691 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 21:35:02,693 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 21:35:02,695 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 21:35:15,083 - docling.document_converter - INFO - Finished converting document amazon_10k_report.pdf in 13.84 sec.
+2026-04-05 21:35:15,104 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:35:22,262 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:35:22,276 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:35:22,281 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:35:22,282 - docling.pipeline.base_pipeline - INFO - Processing document apple_10k_report.pdf
+2026-04-05 21:35:34,409 - docling.document_converter - INFO - Finished converting document apple_10k_report.pdf in 12.13 sec.
+2026-04-05 21:35:34,425 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:35:36,892 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:35:36,911 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:35:43,458 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:35:43,580 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:35:43,601 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:35:43,601 - docling.pipeline.base_pipeline - INFO - Processing document microsoft_10k_report.pdf
+2026-04-05 21:35:55,353 - docling.document_converter - INFO - Finished converting document microsoft_10k_report.pdf in 11.77 sec.
+2026-04-05 21:35:55,381 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:36:02,818 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:36:02,832 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:36:02,839 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:36:02,840 - docling.pipeline.base_pipeline - INFO - Processing document nvidia_10k_report.pdf
+2026-04-05 21:36:15,345 - docling.document_converter - INFO - Finished converting document nvidia_10k_report.pdf in 12.51 sec.
+2026-04-05 21:36:15,369 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:36:23,008 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 21:36:23,030 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 21:36:23,038 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 21:36:23,039 - docling.pipeline.base_pipeline - INFO - Processing document tesla_10k_report.pdf
+2026-04-05 21:36:35,178 - docling.document_converter - INFO - Finished converting document tesla_10k_report.pdf in 12.15 sec.
+2026-04-05 21:36:35,204 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 21:36:41,864 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 22:02:24,057 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 22:02:27,233 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 22:02:27,267 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 22:02:27,268 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 22:02:27,276 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:02:27,279 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 22:02:27,286 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:02:27,296 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 22:02:27,322 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 22:02:27,322 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 22:02:27,474 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 22:02:27,841 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 22:02:27,852 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:02:27,855 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 22:02:27,866 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 22:02:28,435 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 22:02:28,670 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:02:28,671 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 22:02:28,673 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 22:02:41,407 - docling.document_converter - INFO - Finished converting document amazon_10k_report.pdf in 14.17 sec.
+2026-04-05 22:02:41,429 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 22:02:48,680 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-05 22:04:05,310 - root - INFO - Logging initialized. File: logs\2026-04-05.log
+2026-04-05 22:04:08,325 - docling.datamodel.document - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-04-05 22:04:08,360 - docling.document_converter - INFO - Going to convert document batch...
+2026-04-05 22:04:08,361 - docling.document_converter - INFO - Initializing pipeline for StandardPdfPipeline with options hash fdda4d71f00f77721b6f83cf1efc2e62
+2026-04-05 22:04:08,369 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:04:08,371 - docling.models.factories - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-04-05 22:04:08,378 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:04:08,387 - docling.models.factories - INFO - Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-04-05 22:04:08,413 - docling.models.stages.ocr.auto_ocr_model - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-04-05 22:04:08,413 - docling.models.stages.ocr.auto_ocr_model - INFO - easyocr cannot be used because it is not installed.
+2026-04-05 22:04:08,544 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 22:04:08,918 - docling.models.stages.ocr.auto_ocr_model - INFO - Auto OCR model selected rapidocr with torch.
+2026-04-05 22:04:08,926 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:04:08,929 - docling.models.factories - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-04-05 22:04:08,944 - docling.utils.accelerator_utils - INFO - Accelerator device: 'cpu'
+2026-04-05 22:04:09,494 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-04-05 22:04:09,721 - docling.models.factories.base_factory - INFO - Loading plugin 'docling_defaults'
+2026-04-05 22:04:09,723 - docling.models.factories - INFO - Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2']
+2026-04-05 22:04:09,725 - docling.pipeline.base_pipeline - INFO - Processing document amazon_10k_report.pdf
+2026-04-05 22:04:22,778 - docling.document_converter - INFO - Finished converting document amazon_10k_report.pdf in 14.45 sec.
+2026-04-05 22:04:22,798 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-05 22:04:29,035 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-preview:generateContent "HTTP/1.1 200 OK"
